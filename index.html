@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bondi Development — Control Center</title>
+<title>Elevate Studios — Internal Control Center</title>
 <link rel="icon" href="./favicon.ico">
 
 <style>
@@ -15,9 +15,9 @@
 }
 
 :root{
-    --blue:#006DFF;
-    --blue-dark:#0057d9;
-    --blue-light:#eef5ff;
+    --blue:#2878f0;
+    --blue-dark:#175dc5;
+    --blue-light:#edf4ff;
     --green:#16a34a;
     --green-bg:#ecfdf3;
     --orange:#f59e0b;
@@ -265,10 +265,9 @@ body{
     justify-content:space-between;
     align-items:center;
     background:
-        linear-gradient(90deg,rgba(0,109,255,.94),rgba(0,109,255,.55)),
-        url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=85");
-    background-size:cover;
-    background-position:center;
+        radial-gradient(circle at 82% 18%,rgba(255,255,255,.20),transparent 26%),
+        radial-gradient(circle at 70% 110%,rgba(255,255,255,.13),transparent 34%),
+        linear-gradient(115deg,#175dc5 0%,#2878f0 58%,#5797ff 100%);
     margin-bottom:22px;
 }
 
@@ -1177,10 +1176,9 @@ tr:last-child td{
     inset: 0;
     z-index: 99999;
     background:
-        linear-gradient(135deg, rgba(0, 109, 255, 0.92), rgba(0, 45, 120, 0.96)),
-        url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=2000&q=80");
-    background-size: cover;
-    background-position: center;
+        radial-gradient(circle at 18% 20%,rgba(255,255,255,.18),transparent 28%),
+        radial-gradient(circle at 85% 80%,rgba(255,255,255,.13),transparent 30%),
+        linear-gradient(135deg,#102d59 0%,#175dc5 52%,#2878f0 100%);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1243,14 +1241,14 @@ tr:last-child td{
 }
 
 .login-field input:focus {
-    border-color: #006DFF;
+    border-color: #2878f0;
     box-shadow: 0 0 0 3px rgba(0, 109, 255, 0.1);
 }
 
 .login-button {
     width: 100%;
     border: none;
-    background: #006DFF;
+    background: #2878f0;
     color: white;
     padding: 13px;
     border-radius: 9px;
@@ -1261,7 +1259,7 @@ tr:last-child td{
 }
 
 .login-button:hover {
-    background: #0056cc;
+    background: #175dc5;
     transform: translateY(-1px);
 }
 
@@ -1282,6 +1280,248 @@ tr:last-child td{
     font-size: 11px;
     margin-top: 22px;
 }
+
+
+/* ============================================================
+   ELEVATE STUDIOS BRAND LAYER
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root{
+    --blue:#2878f0;
+    --blue-dark:#175dc5;
+    --blue-light:#edf4ff;
+    --text:#172033;
+    --muted:#718096;
+    --border:#e4eaf3;
+    --background:#f6f8fc;
+}
+
+body{
+    background:
+        radial-gradient(circle at 92% 0%,rgba(40,120,240,.055),transparent 25rem),
+        var(--background);
+    font-family:Inter,Arial,Helvetica,sans-serif;
+}
+
+h1,h2,h3,.brand-text strong,.stat-value,.node-name{
+    font-family:"Space Grotesk",Inter,Arial,sans-serif;
+}
+
+.sidebar{
+    background:rgba(255,255,255,.96);
+    border-right:1px solid #e7edf6;
+    box-shadow:8px 0 30px rgba(24,48,84,.025);
+}
+
+.brand{
+    padding:7px 9px 25px;
+    gap:12px;
+}
+
+.brand img{
+    width:43px;
+    height:43px;
+    border-radius:12px;
+    padding:3px;
+    background:#fff;
+}
+
+.brand-text strong{
+    font-family:"Space Grotesk",Inter,sans-serif;
+    font-size:14px;
+    letter-spacing:-.35px;
+}
+
+.brand-text span{
+    font-size:10px;
+    letter-spacing:.02em;
+}
+
+.section-title{
+    color:#9aa8bc;
+    letter-spacing:.12em;
+    font-size:9px;
+}
+
+.nav-item{
+    border-radius:10px;
+    padding:11px 13px;
+    transition:background .18s ease,color .18s ease,transform .18s ease;
+}
+
+.nav-item:hover{
+    background:#f2f6fd;
+    color:var(--blue);
+    transform:translateX(2px);
+}
+
+.nav-item.active{
+    background:linear-gradient(100deg,#eaf2ff,#f3f7ff);
+    color:#216bd8;
+    box-shadow:inset 3px 0 0 var(--blue);
+}
+
+.main{
+    background:transparent;
+}
+
+.topbar{
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(16px);
+    border-bottom:1px solid #e8edf5;
+}
+
+.breadcrumb strong{
+    font-weight:700;
+}
+
+.content{
+    padding:30px;
+}
+
+.hero{
+    border-radius:19px;
+    min-height:220px;
+    padding:34px;
+    box-shadow:0 18px 45px rgba(23,93,197,.14);
+}
+
+.hero:after{
+    width:470px;
+    height:470px;
+    right:-130px;
+    top:-205px;
+    border:1px solid rgba(255,255,255,.19);
+    box-shadow:0 0 0 34px rgba(255,255,255,.035),0 0 0 70px rgba(255,255,255,.025);
+}
+
+.hero-logo{
+    background:rgba(255,255,255,.96);
+    border:1px solid rgba(255,255,255,.55);
+    border-radius:16px;
+    padding:9px;
+}
+
+.hero h1{
+    font-family:"Space Grotesk",Inter,sans-serif;
+    font-size:clamp(27px,3vw,36px);
+    letter-spacing:-1.2px;
+}
+
+.hero p{
+    font-size:13px;
+}
+
+.page-head h2{
+    font-family:"Space Grotesk",Inter,sans-serif;
+    letter-spacing:-.6px;
+}
+
+.stat-card,.panel,.node{
+    border:1px solid #e7edf5;
+    border-radius:14px;
+    box-shadow:0 5px 20px rgba(25,48,82,.035);
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+
+.stat-card:hover,.node:hover{
+    transform:translateY(-2px);
+    border-color:#d4e2f7;
+    box-shadow:0 10px 26px rgba(25,48,82,.065);
+}
+
+.stat-card{
+    padding:19px;
+}
+
+.stat-icon,.activity-icon{
+    background:#edf4ff;
+    color:#2878f0;
+}
+
+.stat-value{
+    letter-spacing:-1px;
+}
+
+.panel{
+    padding:19px;
+}
+
+.panel-head h3{
+    font-family:"Space Grotesk",Inter,sans-serif;
+    letter-spacing:-.2px;
+}
+
+.btn{
+    border-radius:9px;
+    transition:all .16s ease;
+}
+
+.btn:hover{
+    transform:translateY(-1px);
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,#2878f0,#216bd8);
+    border-color:#2878f0;
+    box-shadow:0 5px 13px rgba(40,120,240,.16);
+}
+
+.badge-blue{
+    background:#edf4ff;
+    color:#216bd8;
+}
+
+.order,.incident,.announcement-pin{
+    border-radius:11px;
+}
+
+.login-screen{
+    background:
+        radial-gradient(circle at 18% 20%,rgba(255,255,255,.18),transparent 28rem),
+        radial-gradient(circle at 85% 80%,rgba(255,255,255,.12),transparent 30rem),
+        linear-gradient(135deg,#102d59 0%,#175dc5 52%,#2878f0 100%);
+}
+
+.login-box{
+    border:1px solid rgba(255,255,255,.6);
+    border-radius:20px;
+    box-shadow:0 30px 90px rgba(7,25,55,.28);
+}
+
+.login-brand h1{
+    font-family:"Space Grotesk",Inter,sans-serif;
+    letter-spacing:-.7px;
+}
+
+.login-brand img{
+    object-fit:contain;
+    border-radius:12px;
+}
+
+.login-button{
+    background:linear-gradient(135deg,#2878f0,#216bd8);
+    box-shadow:0 7px 18px rgba(40,120,240,.2);
+}
+
+.login-button:hover{
+    background:#175dc5;
+}
+
+.console{
+    box-shadow:0 8px 24px rgba(11,18,32,.12);
+}
+
+@media(max-width:750px){
+    .content{padding:16px;}
+    .hero{padding:24px;border-radius:15px;}
+    .hero-left{gap:13px;}
+    .hero-logo{width:60px;height:60px;}
+    .hero h1{font-size:25px;}
+}
+
+
 </style>
 </head>
 
@@ -1295,12 +1535,12 @@ tr:last-child td{
     <div class="login-box">
 
         <div class="login-brand">
-            <img src="img.png" alt="Bondi Development">
+            <img src="assets/logo.png" alt="Elevate Studios">
 
-            <h1>Bondi Development</h1>
+            <h1>Elevate Studios</h1>
 
             <p>
-                Enterprise Development & Systems Dashboard
+                Internal Operations & Systems Dashboard
             </p>
         </div>
 
@@ -1348,7 +1588,7 @@ tr:last-child td{
         </form>
 
         <div class="login-footer">
-            Bondi Development Internal Systems
+            Elevate Studios · Internal Systems
         </div>
 
     </div>
@@ -1361,9 +1601,9 @@ tr:last-child td{
 <aside class="sidebar">
 
     <div class="brand">
-        <img src="img.png" alt="Bondi Development">
+        <img src="assets/logo.png" alt="Elevate Studios">
         <div class="brand-text">
-            <strong>Bondi Development</strong>
+            <strong>Elevate Studios</strong>
             <span>Control Center</span>
         </div>
     </div>
@@ -1445,7 +1685,7 @@ tr:last-child td{
             <div class="sidebar-user">
                 <div class="avatar">IS</div>
                 <div>
-                    <strong style="font-size:10px;">itxskylar</strong>
+                    <strong style="font-size:10px;">Jet Pollitt</strong>
                     <div style="font-size:9px;color:#64748b;">CEO</div>
                 </div>
             </div>
@@ -1464,7 +1704,7 @@ tr:last-child td{
     <header class="topbar">
 
         <div class="breadcrumb">
-            Bondi Development
+            Elevate Studios
             <span style="margin:0 5px;">/</span>
             <strong id="breadcrumb">Dashboard</strong>
         </div>
@@ -1479,7 +1719,7 @@ tr:last-child td{
             <div class="user-pill">
                 <div class="avatar">IS</div>
                 <div>
-                    <strong>itxskylar</strong>
+                    <strong>Jet Pollitt</strong>
                     <span style="color:#94a3b8;">(CEO)</span>
                 </div>
             </div>
@@ -1498,11 +1738,11 @@ tr:last-child td{
 
             <div class="hero-left">
 
-                <img class="hero-logo" src="img.png" alt="Bondi Development Logo">
+                <img class="hero-logo" src="assets/logo.png" alt="Elevate Studios Logo">
 
                 <div>
-                    <h1>Bondi Development</h1>
-                    <p>Enterprise Development & Systems Control Center</p>
+                    <h1>Elevate Studios</h1>
+                    <p>Internal Operations & Systems Control Center</p>
                 </div>
 
             </div>
@@ -1538,9 +1778,19 @@ tr:last-child td{
 <script>
 
 /* ==============================================================
-   BONDI DEVELOPMENT — INTERNAL System ENGINE
+   ELEVATE STUDIOS — INTERNAL System ENGINE
    Everything in this application is fictional/local.
 ================================================================ */
+
+// One-time migration from the previous Bondi Development browser storage keys.
+["announcements","incidents","logged_in","orders"].forEach(key => {
+    const oldKey = "bondi_" + key;
+    const newKey = "elevate_" + key;
+    const oldValue = localStorage.getItem(oldKey);
+    if (oldValue !== null && localStorage.getItem(newKey) === null) {
+        localStorage.setItem(newKey, oldValue);
+    }
+});
 
 const APP = {
 
@@ -1651,7 +1901,7 @@ const APP = {
 
     orders: [
         {
-            id:"#BD-10482",
+            id:"#ES-10482",
             name:"Discord Bot Infrastructure",
             client:"Alex Morgan",
             email:"alex.morgan@gmail.com",
@@ -1660,7 +1910,7 @@ const APP = {
             details:"Moderation bot, ticket system, logging, slash commands, role synchronization."
         },
         {
-            id:"#BD-10481",
+            id:"#ES-10481",
             name:"Business Website",
             client:"Sarah Lee",
             email:"sarah.dev@webstarmail.com",
@@ -1669,7 +1919,7 @@ const APP = {
             details:"Responsive landing page, booking system, administration portal and CMS."
         },
         {
-            id:"#BD-10480",
+            id:"#ES-10480",
             name:"Backend API Platform",
             client:"DevCore Labs",
             email:"devcore@labs.io",
@@ -1678,7 +1928,7 @@ const APP = {
             details:"REST API, authentication, database integration, rate limiting and logging."
         },
         {
-            id:"#BD-10479",
+            id:"#ES-10479",
             name:"Discord Economy System",
             client:"Jake Wilson",
             email:"jake.wilson@outlook.com",
@@ -1714,10 +1964,10 @@ const APP = {
 
     console: [],
 
-    announcements: JSON.parse(localStorage.getItem("bondi_announcements") || "[]")
+    announcements: JSON.parse(localStorage.getItem("elevate_announcements") || "[]")
 };
 
-const savedIncidents = localStorage.getItem("bondi_incidents");
+const savedIncidents = localStorage.getItem("elevate_incidents");
 if(savedIncidents){
     try { APP.incidents = JSON.parse(savedIncidents); } catch(e) {}
 }
@@ -1748,7 +1998,7 @@ function initialise(){
 
     });
 
-    consoleLog("Bondi Development Control Center initialized.","success");
+    consoleLog("Elevate Studios Control Center initialized.","success");
     consoleLog("Environment: PRODUCTION System","normal");
     consoleLog("Infrastructure monitor connected to local System state.","success");
 
@@ -1926,7 +2176,7 @@ function renderGlobalStatus(){
                             All systems operational
                         </div>
                         <div class="alert-description">
-                            Bondi Development infrastructure is operating normally. All available primary services are responding.
+                            Elevate Studios infrastructure is operating normally. All available primary services are responding.
                         </div>
                     </div>
                 </div>
@@ -2005,7 +2255,7 @@ function dashboardPage(){
 
             <div>
                 <h2>Dashboard</h2>
-                <p>Overview of Bondi Development operations and infrastructure.</p>
+                <p>Overview of Elevate Studios operations and infrastructure.</p>
             </div>
 
             <div class="page-actions">
@@ -2115,12 +2365,12 @@ function dashboardPage(){
 
                                 <stop
                                     offset="0%"
-                                    stop-color="#006DFF"
+                                    stop-color="#2878f0"
                                     stop-opacity=".22"/>
 
                                 <stop
                                     offset="100%"
-                                    stop-color="#006DFF"
+                                    stop-color="#2878f0"
                                     stop-opacity="0"/>
 
                             </linearGradient>
@@ -2368,12 +2618,12 @@ function analyticsPage(){
 
                             <stop
                                 offset="0%"
-                                stop-color="#006DFF"
+                                stop-color="#2878f0"
                                 stop-opacity=".2"/>
 
                             <stop
                                 offset="100%"
-                                stop-color="#006DFF"
+                                stop-color="#2878f0"
                                 stop-opacity="0"/>
 
                         </linearGradient>
@@ -2427,11 +2677,11 @@ function analyticsPage(){
                     <h3>System Rating</h3>
                 </div>
 
-                <div style="font-size:34px;font-weight:800;color:#006DFF;">
+                <div style="font-size:34px;font-weight:800;color:#2878f0;">
                     4.8
                 </div>
 
-                <div style="color:#006DFF;font-size:20px;margin-top:3px;">
+                <div style="color:#2878f0;font-size:20px;margin-top:3px;">
                     ★★★★★
                 </div>
 
@@ -2487,7 +2737,7 @@ function progressRow(label,value){
                 <div style="
                     width:${numeric}%;
                     height:100%;
-                    background:#006DFF;
+                    background:#2878f0;
                     border-radius:10px;
                 "></div>
 
@@ -2948,11 +3198,11 @@ function averageLatency(){
 ================================================================ */
 
 function saveAnnouncements(){
-    localStorage.setItem("bondi_announcements", JSON.stringify(APP.announcements));
+    localStorage.setItem("elevate_announcements", JSON.stringify(APP.announcements));
 }
 
 function saveIncidents(){
-    localStorage.setItem("bondi_incidents", JSON.stringify(APP.incidents));
+    localStorage.setItem("elevate_incidents", JSON.stringify(APP.incidents));
 }
 
 function esc(value){
@@ -2986,7 +3236,7 @@ function announcementPins(){
                 <span style="font-size:9px;color:#94a3b8;">${formatDate(a.createdAt)}</span>
             </div>
             <div class="announcement-message">${esc(a.message)}</div>
-            <div class="announcement-meta">Posted by ${esc(a.createdBy || "itxskylar")}</div>
+            <div class="announcement-meta">Posted by ${esc(a.createdBy || "Jet Pollitt")}</div>
         </div>
     `).join("") : "";
 }
@@ -3011,7 +3261,7 @@ function createAnnouncement(){
         id:"ANN-"+Math.floor(1000+Math.random()*9000),
         title, message, color,
         active:true,
-        createdBy:"itxskylar",
+        createdBy:"Jet Pollitt",
         createdAt:new Date().toISOString()
     });
 
@@ -3116,7 +3366,7 @@ function saveIncident(id=""){
         APP.incidents.unshift({
             id:"INC-"+Math.floor(10000+Math.random()*90000),
             title, description, severity, status, affected,
-            createdBy:"itxskylar",
+            createdBy:"Jet Pollitt",
             createdAt:new Date().toISOString(),
             updatedAt:new Date().toISOString()
         });
@@ -3183,7 +3433,7 @@ function incidentsPage(){
                             <span>Status: ${esc(incident.status)}</span>
                             ${incident.affected ? `<span>Affected: ${esc(incident.affected)}</span>` : ""}
                             <span>Created ${formatDate(incident.createdAt)}</span>
-                            <span>By ${esc(incident.createdBy || "itxskylar")}</span>
+                            <span>By ${esc(incident.createdBy || "Jet Pollitt")}</span>
                         </div>
                         <div class="incident-actions">
                             <button class="btn" onclick="openIncidentModal('${esc(incident.id)}')">Edit</button>
@@ -3220,7 +3470,7 @@ function consolePage(){
         <div class="console">
 
             <div class="console-head">
-                <span>bondi-control://infrastructure</span>
+                <span>elevate-control://infrastructure</span>
                 <span>CONNECTED</span>
             </div>
 
@@ -3240,7 +3490,7 @@ function consolePage(){
                 class="console-input"
                 onsubmit="executeCommand(event)">
 
-                <span>bondi@control:~$</span>
+                <span>elevate@control:~$</span>
 
                 <input
                     id="commandInput"
@@ -3333,7 +3583,7 @@ function executeCommand(event){
         return;
 
     consoleLog(
-        "bondi@control:~$ " + command
+        "elevate@control:~$ " + command
     );
 
     if(command === "help"){
@@ -3541,7 +3791,7 @@ function executeCommand(event){
 
 function settingsPage(){
     return `
-        <div class="page-head"><div><h2>System Settings</h2><p>Control the System Bondi Development environment.</p></div></div>
+        <div class="page-head"><div><h2>System Settings</h2><p>Control the System Elevate Studios environment.</p></div></div>
 
         <div class="panel">
             <div class="panel-head"><h3>Infrastructure State</h3><span>Global setting</span></div>
@@ -3561,7 +3811,7 @@ function settingsPage(){
                 <div class="announcement-pin pin-${esc(a.color)}">
                     <div class="announcement-top"><div><div class="pin-label"><span class="pin-dot"></span> ${esc(a.color)} PIN</div><div class="announcement-title">${esc(a.title)}</div></div><button class="btn btn-danger" onclick="removeAnnouncement('${esc(a.id)}')">Remove</button></div>
                     <div class="announcement-message">${esc(a.message)}</div>
-                    <div class="announcement-meta">${esc(a.id)} • Posted by ${esc(a.createdBy || "itxskylar")} • ${formatDate(a.createdAt)}</div>
+                    <div class="announcement-meta">${esc(a.id)} • Posted by ${esc(a.createdBy || "Jet Pollitt")} • ${formatDate(a.createdAt)}</div>
                 </div>`).join("") : `<div class="empty">No announcement pins have been created.</div>`}
         </div>
 
@@ -3574,11 +3824,11 @@ function settingsPage(){
         <div class="panel">
             <div class="panel-head"><h3>System Information</h3></div>
             <table>
-                <tr><td>Application</td><td>Bondi Development Control Center</td></tr>
-                <tr><td>Build</td><td>BD-CC 4.8.2</td></tr>
+                <tr><td>Application</td><td>Elevate Studios Control Center</td></tr>
+                <tr><td>Build</td><td>ES-CC 4.8.2</td></tr>
                 <tr><td>Telemetry Engine</td><td>Local System Engine</td></tr>
                 <tr><td>Nodes Registered</td><td>6</td></tr>
-                <tr><td>Session</td><td>itxskylar / CEO</td></tr>
+                <tr><td>Session</td><td>Jet Pollitt / CEO</td></tr>
                 <tr><td>Announcements</td><td>${APP.announcements.length} pinned</td></tr>
                 <tr><td>Incidents</td><td>${APP.incidents.length} logged</td></tr>
             </table>
@@ -3599,7 +3849,7 @@ function activityTemplate(){
             <div class="activity-icon">✓</div>
 
             <div>
-                <strong>Order BD-10479 completed</strong>
+                <strong>Order ES-10479 completed</strong>
                 <p>Discord Economy System delivered.</p>
                 <time>8 minutes ago</time>
             </div>
@@ -4001,7 +4251,7 @@ function drawHeartbeats(){
             ? "#ef4444"
             : node.status === "BACKUP"
             ? "#f59e0b"
-            : "#006DFF";
+            : "#2878f0";
 
         ctx.lineWidth=2;
 
@@ -4133,7 +4383,7 @@ window.addEventListener(
 </script>
 <script>
 /* =========================================
-   BONDI DEVELOPMENT LOGIN SYSTEM
+   ELEVATE STUDIOS LOGIN SYSTEM
 ========================================= */
 
 const LOGIN_EMAIL = "pollittjet@gmail.com";
@@ -4147,7 +4397,7 @@ const loginError = document.getElementById("loginError");
 // Check whether the user is already logged in
 function checkLogin() {
 
-    const loggedIn = localStorage.getItem("bondi_logged_in");
+    const loggedIn = localStorage.getItem("elevate_logged_in");
 
     if (loggedIn === "true") {
         loginScreen.style.display = "none";
@@ -4171,7 +4421,7 @@ loginForm.addEventListener("submit", function(event) {
     ) {
 
         // Save login
-        localStorage.setItem("bondi_logged_in", "true");
+        localStorage.setItem("elevate_logged_in", "true");
 
         // Hide login screen
         loginScreen.style.display = "none";
@@ -4199,7 +4449,7 @@ checkLogin();
 // Global logout function
 function logout() {
 
-    localStorage.removeItem("bondi_logged_in");
+    localStorage.removeItem("elevate_logged_in");
 
     location.reload();
 }
@@ -4717,8 +4967,8 @@ function generateOrderID(){
         const number =
             parseInt(
                 String(order.id)
-                .replace("#BD-","")
-                .replace("BD-","")
+                .replace("#ES-","")
+                .replace("ES-","")
             );
 
 
@@ -4732,7 +4982,7 @@ function generateOrderID(){
     });
 
 
-    return "#BD-" + (highest + 1);
+    return "#ES-" + (highest + 1);
 
 }
 
@@ -4745,7 +4995,7 @@ function generateOrderID(){
 function saveOrders(){
 
     localStorage.setItem(
-        "bondi_orders",
+        "elevate_orders",
         JSON.stringify(APP.orders)
     );
 
@@ -4758,7 +5008,7 @@ function loadOrders(){
 
         const saved =
             localStorage.getItem(
-                "bondi_orders"
+                "elevate_orders"
             );
 
 
